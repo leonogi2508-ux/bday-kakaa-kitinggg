@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday!</title>
+<style>
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ffe1ec, #f8c5d8);
+  font-family: Georgia, serif;
+  text-align: center;
+  color: #75465a;
+}
+.card {
+  background: white;
+  padding: 35px 25px;
+  border-radius: 25px;
+  max-width: 400px;
+  margin: 20px;
+  box-shadow: 0 10px 30px #b77a8b44;
+}
+h1 { color: #d66d91; }
+button {
+  background: #d66d91;
+  color: white;
+  border: none;
+  padding: 13px 25px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 16px;
+}
+#pesan { display: none; line-height: 1.8; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>🎂 Happy Birthday Kakaak Deweyy! 🎂</h1>
+  <p>Hari ini adalah hari spesial untuk seseorang yang istimewa.</p>
+  <button onclick="bukaPesan()">Buka Kejutan ❤️</button>
+  <div id="pesan">
+    <h2>Selamat Ulang Tahun Kak Kiting!</h2>
+    <p>Semoga setiap langkah kakak dipenuhi kebahagiaan,
+    kesehatan, dan hal-hal baik. Terima kasih sudah
+    menjadi kakakku di perantauan ini kak eeee ❤️</p>
+    <p>Semoga semua harapan kakak satu per satu terwujud. ❤️</p>
+  </div>
+</div>
+<script>
+function bukaPesan() {
+  document.getElementById("pesan").style.display = "block";
+}
+</script>
+</body>
+</html>
